@@ -1,0 +1,13 @@
+{
+  "name": "thailand-massage-guide-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs"
+  },
+  "dependencies": {
+    "@decentnetwork/beagle-connect": "^0.2.0",
+    "@decentnetwork/beagle-service": "^0.4.1",
+    "esbuild": "^0.28.2"
+  }
+}
